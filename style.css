@@ -1,0 +1,15 @@
+body{
+  text-align: center;
+}
+.button{
+  height:100px;
+  width: 100px;
+  margin: 20px;
+  border: none;
+  cursor: pointer;
+ 
+}
+.image{
+  height: 100px;
+  width: 95px;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Cricket Game</title>
+</head>
+<body>
+  <h1>Bat Ball Stump Game</h1>
+  <button onclick="
+  
+  
+    let computerChoice=computeChoice();
+    let resultMsg=getResult('bat',computerChoice);
+    showResult('bat',computerChoice,resultMsg);
+
+   " class="button"><img src="image/bat image.png" alt="bat-img" class="image"></button>
+  <button onclick="
+      computerChoice=computeChoice();
+      resultMsg=getResult('ball',computerChoice);
+      showResult('ball',computerChoice,resultMsg);
+  
+ "class="button"><img src="image/ball image.png" alt="ball-img" class="image"></button>
+  <button onclick="
+     computerChoice=computeChoice();
+     resultMsg=getResult('stump',computerChoice);
+     showResult('stump',computerChoice,resultMsg);
+
+  "class="button"><img src="image/stump image.jpg" alt="stump-img" class="image"></button>
+
+   <h2 id="a"></h2>  
+    <h2 id="b"></h2>  
+
+    <h2 id="c"></h2>
+    <h2 id="d"></h2>
+
+  <button onclick="localStorage.clear()
+      resetScore();
+      showResult();" style="background-color: rgb(162, 162, 220) ;">Reset ⟳</button>
+
+  <script src="index.js"></script>
+</body>
+</html>
